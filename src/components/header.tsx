@@ -109,15 +109,15 @@ export default function Header() {
         <div className="container mx-auto px-4 flex justify-between items-center text-sm">
           <div className="flex items-center space-x-4">
             <div className="flex items-center space-x-2">
-              <span>📍</span>
+    
               <span>{contactInfo.address}</span>
             </div>
             <div className="flex items-center space-x-2">
-              <span>📞</span>
+  
               <span>{contactInfo.phone1}</span>
             </div>
             <div className="flex items-center space-x-2">
-              <span>📞</span>
+
               <span>{contactInfo.phone2}</span>
             </div>
           </div>
